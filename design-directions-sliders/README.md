@@ -59,7 +59,6 @@ Add a "Copy values" button that copies the current values as CSS variable lines 
 ### 4. Paste the values back
 
 ```
-Here are the values I settled on:
 <the lines the Copy values button gave you>
 Make them the defaults in index.html and remove the tuning panel.
 ```
